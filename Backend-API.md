@@ -79,6 +79,7 @@ POST
     "address": "123 fake st"
   }
 }
+```
 
 **Returns** ok status code on successful update.
 
