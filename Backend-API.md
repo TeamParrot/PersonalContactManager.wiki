@@ -19,9 +19,11 @@ POST
 }
 ```
 
-## /api/add
+## /api/contact
 
 POST
+
+Creates a new contact in the database for the user corresponding to the given login token.
 
 **Expects** a json body containing a single new contact for the logged in user.
 
@@ -45,33 +47,37 @@ POST
 }
 ```
 
-## /api/delete
+## /api/contact/\<id\>
 
-POST
+DELETE
 
-**Expects** a json body containing the _id_ of a contact to delete.
+Deletes a contact with the given _id_.
+
+**Expects** a json body containing the session token.
 
 ```json
 {
-  "token": "eyJhbGc...5CSpyHI",
-  "id": "1j4Fqp"
+  "token": "eyJhbGc...5CSpyHI"
 }
 ```
 
-**Returns** ok status code on successful deletion.
+**Returns** 200 OK on successful deletion.
 
-**Errors** otherwise.
+**Returns** 401 Unauthorized if the login token is malformed or expired.
 
-## /api/update
+**Returns** 404 Not Found if no contact exists with the given _id_ for the logged in user.
 
-POST
+## /api/contact/\<id\>
 
-**Expects** a json body containing the _id_ of a contact to update and the updated details.
+PUT
+
+Updates a contact with given _id_.
+
+**Expects** a json body containing the contact's updated details.
 
 ```json
 {
   "token": "eyJhbGc...5CSpyHI",
-  "id": "1j4Fqp",
   "contact": {
     "firstname": "bob",
     "lastname": "dole",
@@ -81,6 +87,8 @@ POST
 }
 ```
 
-**Returns** ok status code on successful update.
+**Returns** 200 OK on successful update.
 
-**Errors** otherwise.
+**Returns** 401 Unauthorized if the login token is malformed or expired.
+
+**Returns** 404 Not Found if no contact exists with the given _id_ for the logged in user.
