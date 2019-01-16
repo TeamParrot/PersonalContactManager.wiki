@@ -23,7 +23,7 @@ POST
 
 POST
 
-**Expects** a json body containing a single contact for the logged in user.
+**Expects** a json body containing a single new contact for the logged in user.
 
 ```json
 {
