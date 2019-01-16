@@ -2,6 +2,8 @@
 
 POST
 
+Logs a user in with the given credentials.
+
 **Expects** a json body containing the login credentials.
 
 ```json
@@ -11,13 +13,58 @@ POST
 }
 ```
 
-**Returns** a json body which contains the login token.
+**Returns** 200 OK and a json body which contains the login token on successful login.
 
 ```json
 {
   "token": "eyJhbGc...5CSpyHI"
 }
 ```
+
+**Returns** 401 Unauthorized if the login fails.
+
+## /api/logout
+
+POST
+
+Logs a user out with the given token.
+
+**Expects** a json body containing the session token.
+
+```json
+{
+  "token": "eyJhbGc...5CSpyHI"
+}
+```
+
+**Returns** 200 OK if the user was logged out.
+
+**Returns** 401 Unauthorized if the token is malformed.
+
+## /api/register
+
+POST
+
+Creates an account for the given credentials.
+
+**Expects** a json body containing the login credentials.
+
+```json
+{
+  "username": "leinecker01",
+  "password": "foobar"
+}
+```
+
+**Returns** 200 OK and a json body which contains the login token.
+
+```json
+{
+  "token": "eyJhbGc...5CSpyHI"
+}
+```
+
+**Returns** 409 Conflict if a user already exists with that username.
 
 ## /api/contacts
 
