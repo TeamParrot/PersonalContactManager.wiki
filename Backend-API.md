@@ -13,13 +13,7 @@ Logs a user in with the given credentials.
 }
 ```
 
-**Returns** 200 OK and a json body which contains the login token on successful login.
-
-```json
-{
-  "token": "eyJhbGc...5CSpyHI"
-}
-```
+**Returns** 200 OK and sets a token cookie on success.
 
 **Returns** 401 Unauthorized if the login fails.
 
@@ -29,13 +23,7 @@ POST
 
 Logs a user out with the given token.
 
-**Expects** a json body containing the session token.
-
-```json
-{
-  "token": "eyJhbGc...5CSpyHI"
-}
-```
+**Expects** the user is logged in and the token cookie is set.
 
 **Returns** 200 OK if the user was logged out.
 
@@ -56,13 +44,7 @@ Creates an account for the given credentials.
 }
 ```
 
-**Returns** 200 OK and a json body which contains the login token.
-
-```json
-{
-  "token": "eyJhbGc...5CSpyHI"
-}
-```
+**Returns** 200 OK and sets the token cookie.
 
 **Returns** 409 Conflict if a user already exists with that username.
 
@@ -72,13 +54,7 @@ GET
 
 Gets all the contacts associated with the given login token.
 
-**Expects** a json body containing the session token.
-
-```json
-{
-  "token": "eyJhbGc...5CSpyHI"
-}
-```
+**Expects** the token cookie to be correctly set.
 
 **Returns** 200 OK and a json list of the contacts for the given token if logged in.
 
@@ -117,11 +93,10 @@ POST
 
 Creates a new contact in the database for the user corresponding to the given login token.
 
-**Expects** a json body containing a single new contact for the logged in user.
+**Expects** a json body containing a single new contact for the logged in user and a valid token cookie.
 
 ```json
 {
-  "token": "eyJhbGc...5CSpyHI",
   "contact": {
     "firstname": "bob",
     "lastname": "dole",
@@ -149,13 +124,7 @@ DELETE
 
 Deletes a contact with the given _id_.
 
-**Expects** a json body containing the session token.
-
-```json
-{
-  "token": "eyJhbGc...5CSpyHI"
-}
-```
+**Expects** the token cookie to be correctly set.
 
 **Returns** 200 OK on successful deletion.
 
@@ -169,11 +138,10 @@ PUT
 
 Updates a contact with given _id_.
 
-**Expects** a json body containing the contact's updated details.
+**Expects** a json body containing the contact's updated details and a valid token cookie.
 
 ```json
 {
-  "token": "eyJhbGc...5CSpyHI",
   "contact": {
     "firstname": "bob",
     "lastname": "dole",
