@@ -118,6 +118,8 @@ Creates a new contact in the database for the user corresponding to the given lo
 }
 ```
 
+**Returns** 401 Unauthorized if the login token is malformed or expired.
+
 ## /api/contacts/\<id\>
 
 DELETE
