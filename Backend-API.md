@@ -62,9 +62,9 @@ Gets all the contacts associated with the given login token.
 [
   {
     "id": "1j4Fqp",
-    "firstname": "bob",
-    "lastname": "dole",
-    "phonenumber": "4075559999",
+    "firstName": "bob",
+    "lastName": "dole",
+    "phoneNumber": "4075559999",
     "email": "dummy@fakemail.net",
     "address": "123 fake st",
     "city": "Orlando",
@@ -73,9 +73,9 @@ Gets all the contacts associated with the given login token.
   },
   {
     "id": "2rjp1Pq",
-    "firstname": "jim",
-    "lastname": "henson",
-    "phonenumber": "4075558888",
+    "firstName": "jim",
+    "lastName": "henson",
+    "phoneNumber": "4075558888",
     "email": "elmo@fakemail.net",
     "address": "sesame street",
     "city": "Oakland",
@@ -98,9 +98,9 @@ Creates a new contact in the database for the user corresponding to the given lo
 ```json
 {
   "contact": {
-    "firstname": "bob",
-    "lastname": "dole",
-    "phonenumber": "4075559999",
+    "firstName": "bob",
+    "lastName": "dole",
+    "phoneNumber": "4075559999",
     "email": "dummy@fakemail.net",
     "address": "123 fake st",
     "city": "Orlando",
@@ -145,9 +145,9 @@ Updates a contact with given _id_.
 ```json
 {
   "contact": {
-    "firstname": "bob",
-    "lastname": "dole",
-    "phonenumber": "4075559999",
+    "firstName": "bob",
+    "lastName": "dole",
+    "phoneNumber": "4075559999",
     "email": "dummy@fakemail.net",
     "address": "123 fake st",
     "city": "Orlando",
