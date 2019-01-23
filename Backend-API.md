@@ -162,3 +162,48 @@ Updates a contact with given _id_.
 **Returns** 401 Unauthorized if the login token is malformed or expired.
 
 **Returns** 404 Not Found if no contact exists with the given _id_ for the logged in user.
+
+## /api/search
+
+POST
+
+Searches through the logged in user's contacts for a contact related to the search term.
+
+**Expects** the user to be logged in and a body containing the search string.
+
+```json
+{
+  "search": "john doe"
+}
+```
+
+**Returns** 200 OK on a successful search and a response containing the related contacts.
+
+```json
+[
+  {
+    "id": "1j4Fqp",
+    "firstName": "bob",
+    "lastName": "dole",
+    "phoneNumber": "4075559999",
+    "email": "dummy@fakemail.net",
+    "address": "123 fake st",
+    "city": "Orlando",
+    "state": "Florida",
+    "zip": "32816"
+  },
+  {
+    "id": "2rjp1Pq",
+    "firstName": "jim",
+    "lastName": "henson",
+    "phoneNumber": "4075558888",
+    "email": "elmo@fakemail.net",
+    "address": "sesame street",
+    "city": "Oakland",
+    "state": "California",
+    "zip": "21765"
+  }
+]
+```
+
+**Returns** 401 Unauthorized if the login token is malformed or expired.
