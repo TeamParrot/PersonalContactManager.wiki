@@ -65,22 +65,14 @@ Gets all the contacts associated with the given login token.
     "firstName": "bob",
     "lastName": "dole",
     "phoneNumber": "4075559999",
-    "email": "dummy@fakemail.net",
-    "address": "123 fake st",
-    "city": "Orlando",
-    "state": "Florida",
-    "zip": "32816"
+    "email": "dummy@fakemail.net"
   },
   {
     "id": "2rjp1Pq",
     "firstName": "jim",
     "lastName": "henson",
     "phoneNumber": "4075558888",
-    "email": "elmo@fakemail.net",
-    "address": "sesame street",
-    "city": "Oakland",
-    "state": "California",
-    "zip": "21765"
+    "email": "elmo@fakemail.net"
   }
 ]
 ```
@@ -101,11 +93,7 @@ Creates a new contact in the database for the user corresponding to the given lo
     "firstName": "bob",
     "lastName": "dole",
     "phoneNumber": "4075559999",
-    "email": "dummy@fakemail.net",
-    "address": "123 fake st",
-    "city": "Orlando",
-    "state": "Florida",
-    "zip": "32816"
+    "email": "dummy@fakemail.net"
   }
 }
 ```
@@ -148,11 +136,7 @@ Updates a contact with given _id_.
     "firstName": "bob",
     "lastName": "dole",
     "phoneNumber": "4075559999",
-    "email": "dummy@fakemail.net",
-    "address": "123 fake st",
-    "city": "Orlando",
-    "state": "Florida",
-    "zip": "32816"
+    "email": "dummy@fakemail.net"
   }
 }
 ```
