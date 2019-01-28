@@ -89,12 +89,10 @@ Creates a new contact in the database for the user corresponding to the given lo
 
 ```json
 {
-  "contact": {
-    "firstName": "bob",
-    "lastName": "dole",
-    "phoneNumber": "4075559999",
-    "email": "dummy@fakemail.net"
-  }
+  "firstName": "bob",
+  "lastName": "dole",
+  "phoneNumber": "4075559999",
+  "email": "dummy@fakemail.net"
 }
 ```
 
@@ -132,12 +130,10 @@ Updates a contact with given _id_.
 
 ```json
 {
-  "contact": {
-    "firstName": "bob",
-    "lastName": "dole",
-    "phoneNumber": "4075559999",
-    "email": "dummy@fakemail.net"
-  }
+  "firstName": "bob",
+  "lastName": "dole",
+  "phoneNumber": "4075559999",
+  "email": "dummy@fakemail.net"
 }
 ```
 
